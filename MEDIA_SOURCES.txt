@@ -1,0 +1,36 @@
+Yakima Valley Libraries — Revised stock image references
+Pexels free-use license: https://www.pexels.com/license/
+Photo subjects were selected using the source pages’ published descriptions.
+Photography is illustrative, not actual YVL patrons or facilities.
+High-resolution remote images are the primary sources. Network access is required.
+Existing local illustrations/template photographs are retained only as offline fallbacks.
+Remote pixels and crop composition could not be visually verified in the restricted environment.
+Provisional logo and Compunnel credit are unchanged.
+
+index.html image 1: Spacious modern public library with bookshelves and study spaces — https://www.pexels.com/photo/6334916/ — requested maximum width 2400px — fallback assets/home-visual-01.svg
+index.html image 2: Students using laptops and books in a modern library — https://www.pexels.com/photo/35545648/ — requested maximum width 2400px — fallback assets/fallback-home-visual-02.webp
+index.html image 3: Woman using a tablet and headphones — https://www.pexels.com/photo/7382349/ — requested maximum width 1600px — fallback assets/home-visual-03.svg
+index.html image 4: Colorful library book cart and children’s book collection — https://www.pexels.com/photo/35758750/ — requested maximum width 1600px — fallback assets/home-visual-04.svg
+index.html image 5: Person studying on a digital tablet with headphones — https://www.pexels.com/photo/4443160/ — requested maximum width 1600px — fallback assets/fallback-home-visual-05.webp
+index.html image 6: Student studying with laptop and books in a library — https://www.pexels.com/photo/16420237/ — requested maximum width 1600px — fallback assets/fallback-home-visual-06.webp
+index.html image 7: Child reading a book in a library — https://www.pexels.com/photo/8500414/ — requested maximum width 1600px — fallback assets/home-visual-07.svg
+index.html image 8: Adult helping a child read a book in a library — https://www.pexels.com/photo/8342411/ — requested maximum width 1600px — fallback assets/home-visual-08.svg
+index.html image 9: Teacher guiding senior adults using laptops in a library — https://www.pexels.com/photo/7983563/ — requested maximum width 1600px — fallback assets/fallback-home-visual-09.webp
+index.html image 10: Teacher reading to a group of children during storytime — https://www.pexels.com/photo/8535177/ — requested maximum width 1600px — fallback assets/fallback-home-visual-10.webp
+index.html image 11: Reader using an e-book on a tablet — https://www.pexels.com/photo/31145638/ — requested maximum width 1600px — fallback assets/home-visual-11.svg
+index.html image 12: Student researching with a laptop and books — https://www.pexels.com/photo/6549856/ — requested maximum width 1600px — fallback assets/home-visual-12.svg
+index.html image 13: Young woman learning online with a laptop and study materials — https://www.pexels.com/photo/8055482/ — requested maximum width 1600px — fallback assets/fallback-home-visual-13.webp
+index.html image 14: Couple watching a film on a laptop at home — https://www.pexels.com/photo/6933161/ — requested maximum width 1600px — fallback assets/home-visual-14.svg
+index.html image 15: People reading and studying inside a library — https://www.pexels.com/photo/13399469/ — requested maximum width 1600px — fallback assets/fallback-home-visual-15.webp
+index.html image 16: Diverse group collaborating in a library — https://www.pexels.com/photo/8199607/ — requested maximum width 1600px — fallback assets/fallback-home-visual-16.webp
+digital-library.html image 1: Students studying together at a library with laptops and books — https://www.pexels.com/photo/6281030/ — requested maximum width 2400px — fallback assets/fallback-digital-visual-01.webp
+digital-library.html image 2: Woman reading an ebook on a tablet — https://www.pexels.com/photo/3060654/ — requested maximum width 1600px — fallback assets/digital-visual-02.svg
+digital-library.html image 3: Close-up of a digital book on a tablet — https://www.pexels.com/photo/7129624/ — requested maximum width 1600px — fallback assets/digital-visual-03.svg
+digital-library.html image 4: Woman listening with headphones while using a tablet — https://www.pexels.com/photo/19488641/ — requested maximum width 1600px — fallback assets/digital-visual-04.svg
+digital-library.html image 5: Person browsing digital articles on a tablet — https://www.pexels.com/photo/5998828/ — requested maximum width 1600px — fallback assets/digital-visual-05.svg
+digital-library.html image 6: Couple watching a movie together on a laptop — https://www.pexels.com/photo/4148897/ — requested maximum width 1600px — fallback assets/digital-visual-06.svg
+digital-library.html image 7: Young man researching with laptop and books — https://www.pexels.com/photo/9572690/ — requested maximum width 1600px — fallback assets/fallback-digital-visual-07.webp
+digital-library.html image 8: Teen studying with a laptop in a library — https://www.pexels.com/photo/8199257/ — requested maximum width 1600px — fallback assets/fallback-digital-visual-08.webp
+digital-library.html image 9: Woman wearing a headset studying a document at a desk — https://www.pexels.com/photo/8681874/ — requested maximum width 1600px — fallback assets/fallback-digital-visual-09.webp
+digital-library.html image 10: Teacher helping a student at a computer in a library — https://www.pexels.com/photo/8199610/ — requested maximum width 1600px — fallback assets/digital-visual-10.svg
+digital-library.html image 11: Adults collaborating with laptops in a library lounge — https://www.pexels.com/photo/16420579/ — requested maximum width 1600px — fallback assets/fallback-digital-visual-11.webp

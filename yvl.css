@@ -1,0 +1,227 @@
+/* Final YVL brand theme, preserving the supplied template geometry. */
+:root{--brand-navy:#083449;--brand-black:#104E70;--brand-mahogany:#104E70;--brand-ink:#172B36;--brand-cream:#F5F8FA;--brand-saffron:#65CFB1;--brand-emerald:#104E70;--brand-bright:#2799DF;--accent-blue:#104E70;--accent-blue-hover:#083449;--accent-cyan:#2799DF;--accent-lime:#65CFB1;--heading-blue:#104E70;--brand-gray:#F5F8FA;--brand-slate:#475B68;--accent-cyan-tint:#DDF8EE;--red-tint:#DDF4FF;--sky:#DDF4FF;--dark-surface:#083449;--charcoal:#172B36;--body:#172B36;--paper:#F5F8FA;--ink-soft:#475B68;--grey-500:#475B68;--monroe-heading-font:Georgia,"Times New Roman",serif}
+#site-header,#site-header.scrolled{background:#fff!important;color:#104E70!important}
+#site-header .nav-left{gap:clamp(9px,1.15vw,18px)!important}
+#site-header .nav-left>li>:is(a,button){font-size:14px!important;color:#172B36!important}
+#site-header .nav-left>li>:is(a,button)[aria-current=page]{color:#087C70!important;text-decoration:underline!important;text-underline-offset:6px;font-weight:700!important}
+#site-header .nav-right{gap:8px!important}
+#site-header .logo-img img{width:clamp(122px,12vw,176px)!important;max-height:58px!important}
+#site-header .nav-cta{white-space:nowrap;background:#104E70!important;color:white!important;border-color:#104E70!important}
+#site-header .theme-btn.icon-only{cursor:default!important;pointer-events:none!important}
+#site-header .accessibility-icon svg{display:block!important;opacity:1!important}
+.hero.slide::after,.rr-hero::after,.page-rent #research-top.rr-hero::after{background:linear-gradient(90deg,rgba(5,28,43,.91) 0%,rgba(8,52,73,.83) 30%,rgba(8,52,73,.57) 52%,rgba(8,52,73,.16) 75%,rgba(8,52,73,.04) 100%)!important}
+.hero .lead,.rr-hero .lead,.hero .eyebrow,.hero .slide-heading,.hero .slide-heading em,.rr-hero h1,.rr-hero h1 em{color:#fff!important}
+.hero .slide-heading em,.rr-hero h1 em{color:#B8F0DE!important}
+img.apf-media,img.hero-photo,.rr-feature-media img,.rr-hero img,.mission-photo img,.loop-video{filter:saturate(1.16) contrast(1.035) brightness(1.015)!important;object-position:center!important}
+.btn-red,.btn-navy{background:#104E70!important;color:#fff!important;border-color:#104E70!important}.btn-red:hover,.btn-navy:hover{background:#083449!important;color:white!important}
+.hero .btn-red,.rr-hero .btn-red{background:#65CFB1!important;color:#083449!important;border-color:#65CFB1!important}.hero .btn-red:hover,.rr-hero .btn-red:hover{background:#A0E9D5!important;color:#083449!important}
+.btn-lime{background:#65CFB1!important;color:#083449!important}.dark-section{background:#083449!important}.dark-section h2,.dark-section h2 em,.dark-section p,.dark-section .eyebrow{color:#fff!important}.dark-section .acc-btn{color:#fff}.dark-section .btn-red{background:#65CFB1!important;color:#083449!important;border-color:#65CFB1!important}
+footer#site-footer{background:#083449!important;color:#fff!important}footer#site-footer .footer-logo img{filter:none!important}footer#site-footer .btn-lime{color:#083449!important}footer .footer-wordmark{opacity:.18!important}footer .footer-lettering{fill:#fff!important}
+.rr-chip{border-radius:4px!important;font-size:14px!important}.rr-chip.is-active{background:#104E70!important;color:#fff!important}.rr-tag,.acc-tag,.pc-brand{border-radius:3px!important}.rr-tag{color:#104E70!important;background:#DDF4FF!important}
+:focus-visible{outline:3px solid #087C70!important;outline-offset:3px!important}.hero :focus-visible,.rr-hero :focus-visible,footer :focus-visible,.dark-section :focus-visible{outline-color:#65CFB1!important}
+.catalog-demo{position:relative;display:flex;max-width:490px;width:100%;gap:0;background:#fff;border-radius:7px;overflow:visible;margin:12px 0 18px;box-shadow:0 3px 18px #0002}.catalog-demo input{border:0;border-radius:7px 0 0 7px;min-width:0;flex:1;padding:13px 16px;font:inherit;font-size:16px;color:#172B36;background:white}.catalog-demo button{border:0;border-radius:0 7px 7px 0;background:#104E70;color:#fff;min-width:52px;display:grid;place-items:center;cursor:pointer}.catalog-message:not(:empty){position:absolute;top:100%;left:0;z-index:5;background:#083449;color:#fff;padding:8px 12px;border-radius:4px;font-size:14px;max-width:100%}.anchor-target{display:block;position:relative;scroll-margin-top:110px}
+.eyebrow,.pc-brand,.acc-tag,.rr-tag,.rr-meta,.rr-note,.rr-desc,.cap,.pl,.by,.sub,.contact-label,.contact-value,.cta-note,.footer-bottom,.cust-tab span,.acc-label{font-size:max(14px,1em)}
+#site-header .nav-left .apf-dropdown a{min-height:36px;line-height:1.4}
+@media(max-width:1150px) and (min-width:901px){#site-header .nav-left{gap:8px!important}#site-header .nav-left>li>:is(a,button){font-size:14px!important}#site-header .nav-right{gap:4px!important}#site-header .logo-img img{width:116px!important}#site-header .nav-right .theme-btn{width:30px!important;height:30px!important}}
+@media(max-width:900px){.hero.slide::after,.rr-hero::after,.page-rent #research-top.rr-hero::after{background:linear-gradient(90deg,rgba(5,28,43,.90),rgba(8,52,73,.74) 50%,rgba(8,52,73,.39))!important}}
+@media(max-width:640px){.hero.slide::after,.rr-hero::after,.page-rent #research-top.rr-hero::after{background:linear-gradient(180deg,rgba(5,28,43,.78),rgba(8,52,73,.87) 70%,rgba(8,52,73,.91))!important}#site-header .logo-img img{width:105px!important}#site-header .nav-right{gap:4px!important}#site-header .nav-cta{font-size:12px!important;padding:7px 9px!important}#site-header .nav-right .theme-btn{width:27px!important;height:27px!important}#site-header .nav-right .theme-btn svg{width:17px!important;height:17px!important}.catalog-demo{margin:8px 0 12px}.catalog-demo input{padding:10px 12px;font-size:14px}}
+.a11y-fab.icon-only{pointer-events:none!important;cursor:default!important}
+/* Keep the original floating accessibility icon rather than duplicating it on mobile. */
+
+
+
+/* Floating visual-only accessibility symbol, on both pages at every breakpoint. */
+.a11y-fab.icon-only{display:grid!important;position:fixed!important;right:max(22px,env(safe-area-inset-right))!important;bottom:max(22px,env(safe-area-inset-bottom))!important;z-index:100!important;width:54px!important;height:54px!important;background:#104E70!important;color:#fff!important;border:2px solid #fff!important;place-items:center!important;pointer-events:none!important;cursor:default!important;box-shadow:0 5px 20px #08344940!important}
+.a11y-fab.icon-only svg{width:27px!important;height:27px!important}
+@media(max-width:640px){.a11y-fab.icon-only{right:max(14px,env(safe-area-inset-right))!important;bottom:max(14px,env(safe-area-inset-bottom))!important;width:48px!important;height:48px!important}}
+/* Preserve template dimensions; avoid inherited municipality-specific photo crops. */
+.hero .hero-photo,.rr-hero .hero-photo{object-fit:cover!important;object-position:50% 42%!important}
+img[data-fallback]{filter:saturate(1.18) contrast(1.035) brightness(1.025)!important;object-position:50% 38%!important}
+#hero .hero-photo{object-position:50% 48%!important}
+#hero-next .hero-photo,.rr-hero .hero-photo{object-position:60% 35%!important}
+@media(max-width:640px){#hero-next .hero-photo,.rr-hero .hero-photo{object-position:55% 32%!important}}
+
+/* Comfortable word spacing and five-item primary navigation. */
+body :is(h1,h2,h3,h4,h5,h6), body :is(h1,h2,h3,h4,h5,h6) :is(em,span),
+body :is(.fc-title,.pc-title,.rr-title,.rr-feature-title,.acc-btn .title,.strip-item strong,.cust-tab strong) {
+  letter-spacing: 0.005em !important;
+  word-spacing: 0.105em !important;
+}
+body .hero-wrap .hero.slide .slide-heading, body .hero.slide h1.display, body .rr-hero h1.display {
+  letter-spacing: 0.005em !important;
+  word-spacing: 0.105em !important;
+}
+#site-header .nav-left > li > :is(a,button){letter-spacing:.015em!important;word-spacing:.06em!important;}
+@media(min-width:901px){
+ #site-header .nav{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;column-gap:clamp(12px,1.6vw,26px);}
+ #site-header .nav-left{gap:clamp(19px,2.35vw,40px)!important;}
+ #site-header .nav-left>li>:is(a,button){font-size:15px!important;}
+ #site-header .nav-right{justify-self:end;}
+}
+@media(min-width:901px) and (max-width:1150px){
+ #site-header .nav-left{gap:clamp(14px,1.7vw,20px)!important;}
+ #site-header .nav-left>li>:is(a,button){font-size:14px!important;}
+ #site-header .nav{grid-template-columns:auto minmax(0,1fr) auto!important;column-gap:12px;}
+}
+@media(max-width:900px){
+ #site-header .nav-left.open{gap:4px!important;overflow-y:auto;}
+ #site-header .nav-left.open>li>.nav-disclosure{font-size:16px!important;min-height:48px;}
+}
+
+
+/* Updated homepage hero imagery and readability using user-provided library photos. */
+.hero.slide::after,.rr-hero::after,.page-rent #research-top.rr-hero::after{background:linear-gradient(92deg,rgba(7,51,73,.92) 0%,rgba(7,51,73,.86) 28%,rgba(16,78,112,.66) 52%,rgba(16,78,112,.24) 76%,rgba(16,78,112,.08) 100%)!important}
+.hero .slide-heading em,.rr-hero h1 em{color:#C7F4E6!important}
+.hero .lead,.rr-hero .lead,.hero .eyebrow,.hero .slide-heading,.hero .slide-heading em,.rr-hero h1,.rr-hero h1 em{color:#fff!important}
+.hero .eyebrow{color:#DFF5FA!important}
+.hero .hero-photo{filter:saturate(1.1) contrast(1.04) brightness(1.01)!important}
+#hero .hero-photo{object-position:72% 50%!important}
+#hero-next .hero-photo{object-position:68% 40%!important}
+@media(max-width:900px){.hero.slide::after,.rr-hero::after,.page-rent #research-top.rr-hero::after{background:linear-gradient(92deg,rgba(7,51,73,.90) 0%,rgba(7,51,73,.78) 42%,rgba(16,78,112,.42) 76%,rgba(16,78,112,.16) 100%)!important}#hero .hero-photo{object-position:76% 50%!important}#hero-next .hero-photo{object-position:74% 40%!important}}
+@media(max-width:640px){.hero.slide::after,.rr-hero::after,.page-rent #research-top.rr-hero::after{background:linear-gradient(180deg,rgba(7,51,73,.70) 0%,rgba(7,51,73,.82) 42%,rgba(7,51,73,.93) 100%)!important}#hero .hero-photo{object-position:73% 50%!important}#hero-next .hero-photo{object-position:72% 38%!important}}
+
+/* Compact headline on the Digital Library hero. */
+#research-top #rr-hero-title {
+  font-size: clamp(34px, 4.2vw, 60px) !important;
+}
+@media (max-width: 900px) {
+  #research-top #rr-hero-title { font-size: clamp(32px, 5.5vw, 50px) !important; }
+}
+@media (max-width: 640px) {
+  #research-top #rr-hero-title { font-size: clamp(28px, 7.5vw, 38px) !important; }
+}
+
+/* Both homepage carousel headlines match the first slide at every breakpoint. */
+#hero #hero-title, #hero-next #hero-next-title { font-size: clamp(37.8px, 4.5vw, 68.4px) !important; }
+@media (max-width: 720px) {
+  #hero #hero-title, #hero-next #hero-next-title { font-size: clamp(28.8px, 7.92vw, 43.2px) !important; }
+}
+@media (max-width: 640px) {
+  #hero #hero-title, #hero-next #hero-next-title { font-size: clamp(23.4px, 7.65vw, 41.4px) !important; }
+}
+
+
+/* Digital Library hero updated with user-provided image and homepage-matched treatment. */
+#research-top .hero-photo{object-fit:cover!important;object-position:78% 18%!important;filter:saturate(1.16) contrast(1.04) brightness(1.02)!important;}
+.page-rent #research-top.rr-hero::after, .rr-hero::after{background:linear-gradient(92deg,rgba(7,51,73,.90) 0%,rgba(7,51,73,.84) 28%,rgba(16,78,112,.62) 52%,rgba(16,78,112,.20) 76%,rgba(16,78,112,.07) 100%)!important;}
+.rr-hero .eyebrow{color:#DFF5FA!important;text-shadow:none!important;}
+.rr-hero h1,.rr-hero h1 em{color:#FFFFFF!important;text-shadow:0 2px 8px rgba(0,0,0,.24)!important;}
+.rr-hero h1 em{color:#C7F4E6!important;}
+.rr-hero .lead{color:#FFFFFF!important;text-shadow:0 1px 3px rgba(0,0,0,.22)!important;}
+
+/* Slightly stronger saturation for all imagery across the site. */
+img.apf-media,img.hero-photo,.rr-feature-media img,.rr-hero img,.mission-photo img,.loop-video,.hero video,.rr-hero video,.pc-media video,.media-image{filter:saturate(1.22) contrast(1.045) brightness(1.02)!important;object-position:center!important;}
+.hero .hero-photo{filter:saturate(1.14) contrast(1.04) brightness(1.015)!important;}
+
+@media(max-width:900px){
+  #research-top .hero-photo{object-position:80% 20%!important;}
+  .page-rent #research-top.rr-hero::after, .rr-hero::after{background:linear-gradient(92deg,rgba(7,51,73,.88) 0%,rgba(7,51,73,.78) 42%,rgba(16,78,112,.40) 76%,rgba(16,78,112,.14) 100%)!important;}
+}
+@media(max-width:640px){
+  #research-top .hero-photo{object-position:77% 14%!important; transform:scale(1.02)!important;}
+  .page-rent #research-top.rr-hero::after, .rr-hero::after{background:linear-gradient(180deg,rgba(7,51,73,.66) 0%,rgba(7,51,73,.80) 42%,rgba(7,51,73,.92) 100%)!important;}
+}
+
+/* Wide user-supplied Digital Library banner: preserve the top and right of the photograph. */
+.page-rent #research-top .hero-photo {object-fit:cover!important;object-position:70% 0%!important;transform:none!important;}
+
+/* Resource imagery: retain the complete subject/device instead of cropping into a shallow frame. */
+.page-rent #rr-grid .rr-thumb {
+  position: relative;
+  height: clamp(200px, 15.5vw, 235px);
+  min-height: 0;
+  overflow: hidden;
+}
+.page-rent #rr-grid .rr-thumb img {
+  position: absolute !important;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+}
+.page-rent #rr-grid :is(#ebooks,#audiobooks,#magazines,#languages) .rr-thumb {
+  background: #E8EFF2 !important;
+}
+.page-rent #rr-grid :is(#ebooks,#audiobooks,#magazines,#languages) .rr-thumb img {
+  object-fit: contain !important;
+  object-position: center center !important;
+  transform: none !important;
+}
+.page-rent #featured .rr-feature-media {
+  background: #E8EFF2;
+  overflow: hidden;
+}
+.page-rent #featured .rr-feature-media img {
+  object-fit: contain !important;
+  object-position: center center !important;
+  transform: none !important;
+}
+.page-home #board-minutes .acc-fig {
+  background: #E8EFF2;
+}
+.page-home #board-minutes .acc-fig img {
+  object-fit: contain !important;
+  object-position: center center !important;
+  transform: none !important;
+  height: calc(100% - 36px) !important;
+}
+/* 25% shorter footer lettering; keep its full horizontal extent. */
+footer#site-footer .footer-lettering {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 1200 / 141 !important;
+}
+
+
+/* Final image/content clarity and footer proportion refinements. */
+.page-home #board-minutes .acc-fig {background:#E8EFF2!important;}
+.page-home #board-minutes .acc-fig img {object-fit:cover!important; object-position:50% 38%!important; height:100%!important; width:100%!important; transform:none!important;}
+/* Footer: reduce oversized wordmark height by 20% while keeping width, and enlarge footer logo by 20%. */
+footer .footer-wordmark .footer-lettering{width:100%!important; height:113px!important; max-height:113px!important; preserveAspectRatio:none!important;}
+footer .footer-logo {max-width:310px!important;}
+footer .footer-logo img{width:296px!important; height:78px!important; max-height:90px!important; object-fit:contain!important;}
+@media(max-width:900px){footer .footer-wordmark .footer-lettering{height:96px!important; max-height:96px!important;} footer .footer-logo{max-width:286px!important;} footer .footer-logo img{width:272px!important; height:72px!important; max-height:82px!important;}}
+@media(max-width:640px){footer .footer-wordmark .footer-lettering{height:78px!important; max-height:78px!important;} footer .footer-logo{max-width:240px!important;} footer .footer-logo img{width:228px!important; height:60px!important; max-height:70px!important;}}
+
+
+/* Full-bleed resource imagery. Keep a common image ratio and tune each focal point. */
+.page-rent #rr-grid .rr-thumb {
+  height: auto !important;
+  aspect-ratio: 16 / 10;
+  min-height: 0 !important;
+  overflow: hidden;
+}
+.page-rent #rr-grid .rr-thumb img,
+.page-rent #rr-grid :is(#ebooks,#audiobooks,#magazines,#languages) .rr-thumb img {
+  position: absolute !important; inset: 0 !important;
+  width: 100% !important; height: 100% !important;
+  object-fit: cover !important;
+  object-position: 50% 30% !important;
+  transform: none !important;
+}
+.page-rent #rr-grid #ebooks .rr-thumb img {object-position: 50% 35% !important;}
+.page-rent #rr-grid #audiobooks .rr-thumb img {object-position: 50% 25% !important;}
+.page-rent #rr-grid #magazines .rr-thumb img {object-position: 50% 17% !important;}
+.page-rent #rr-grid #streaming .rr-thumb img {object-position: 50% 0% !important;}
+.page-rent #rr-grid #research .rr-thumb img {object-position: 50% 60% !important;}
+.page-rent #rr-grid #learning .rr-thumb img {object-position: 50% 0% !important;}
+.page-rent #rr-grid #languages .rr-thumb img {object-position: 50% 0% !important;}
+.page-rent #rr-grid #kids .rr-thumb img {object-position: 50% 0% !important;}
+.page-rent #rr-grid #careers .rr-thumb img {object-position: 50% 30% !important;}
+.page-rent #featured .rr-feature-media img {
+  position: absolute !important; inset: 0 !important;
+  width: 100% !important; height: 100% !important;
+  object-fit: cover !important;
+  object-position: 68% 0% !important;
+  transform: none !important;
+}
+
+/* Reduce the current footer logo dimensions by 20%, on both pages. */
+footer#site-footer .footer-logo{max-width:248px!important;}
+footer#site-footer .footer-logo img{width:236.8px!important;height:62.4px!important;max-height:72px!important;object-fit:contain!important;}
+@media(max-width:900px){footer#site-footer .footer-logo{max-width:228.8px!important;}footer#site-footer .footer-logo img{width:217.6px!important;height:57.6px!important;max-height:65.6px!important;}}
+@media(max-width:640px){footer#site-footer .footer-logo{max-width:192px!important;}footer#site-footer .footer-logo img{width:182.4px!important;height:48px!important;max-height:56px!important;}}
+
+/* Footer column heading hierarchy, on both pages. */
+footer#site-footer .footer-grid h4 { font-size: 18px !important; font-weight: 700 !important; line-height: 1.3 !important; }

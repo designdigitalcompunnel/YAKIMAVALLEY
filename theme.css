@@ -1,0 +1,111 @@
+
+/* Monroe brand refinements */
+:root{--brand-mahogany:#104E70;--brand-ink:#172B36;--brand-cream:#F5F8FA;--brand-saffron:#65CFB1;--brand-emerald:#104E70;--brand-bright:#2799DF;--heading-blue:#104E70;--accent-blue:#104E70;--accent-blue-hover:#083449;--accent-purple:#104E70;--accent-cyan:#2799DF;--brand-navy:#172B36;--brand-black:#104E70;--brand-gray:#F5F8FA;--brand-slate:#475B68}
+#site-header,#site-header.scrolled{background:#fff!important;color:#104E70!important;border-color:#D8E3E9!important}
+#site-header .nav-left > li > :is(a,button){color:#104E70!important;font-size:15px!important}
+#site-header .nav-left > li > :is(a,button):hover,#site-header .nav-left > li > :is(a,button)[aria-current=page]{color:#104E70!important;text-decoration:underline;text-underline-offset:6px}
+#site-header .nav-right .theme-btn,#site-header .menu-toggle{color:#104E70!important;border-color:#B8D2E1!important;background:transparent!important}
+#site-header .nav-cta{background:#104E70!important;color:#fff!important;border-color:#104E70!important}
+#site-header .logo-img img{width:clamp(118px,12vw,178px)!important;max-height:64px!important;height:auto!important}
+#site-header .nav-left .apf-dropdown:not([hidden]){background:#fff!important;border-color:#D8E3E9!important}
+#site-header .nav-left .apf-dropdown a{color:#172B36!important;font-size:14px!important}
+#site-header .nav-left .apf-dropdown a:hover{background:#DDF4FF!important;color:#083449!important}
+#site-header .nav-left{gap:clamp(12px,1.7vw,26px)!important}
+@media(max-width:900px){#site-header .nav-left.open{background:#fff!important}#site-header .nav-left.open > li{border-color:#D8E3E9!important}#site-header .nav-disclosure{font-size:16px!important}}
+.btn-red{background:#104E70!important;color:white!important;border-color:#104E70!important}.btn-red:hover{background:#083449!important;color:white!important}
+.btn-lime{background:#65CFB1!important;color:#172B36!important}.btn-navy{background:#104E70!important;color:#fff!important}
+.hero.slide::after,.rr-hero::after{background:linear-gradient(90deg,rgba(10,27,30,.86) 0%,rgba(10,27,30,.72) 34%,rgba(10,27,30,.42) 64%,rgba(10,27,30,.08) 100%)!important}
+.hero-photo,.apf-media,.rr-feature-media img{filter:saturate(1.18) contrast(1.035)!important}
+.hero .lead,.rr-hero .lead{color:#fff!important}
+footer#site-footer{background:#104E70!important;color:#fff!important}footer#site-footer a,footer#site-footer .about,footer#site-footer h4{color:#fff!important}footer#site-footer .btn-lime{color:#172B36!important}
+footer .footer-wordmark{opacity:.32!important}footer .footer-lettering{fill:#fff!important}
+.rr-tag,.pc-brand,.eyebrow,.acc-tag{border-radius:4px!important;font-size:14px!important;letter-spacing:.035em}
+.rr-chip{border-radius:6px!important;font-size:14px!important}.rr-chip.is-active{background:#104E70!important;color:#fff!important}
+.rr-meta,.rr-desc,.fc-text,.cta-note,.contact-label,.footer-bottom,.pl,.cap,.by,.sub{font-size:max(14px,1em)}
+:focus-visible{outline:3px solid #104E70!important;outline-offset:3px!important}.hero :focus-visible,.rr-hero :focus-visible,footer :focus-visible{outline-color:#65CFB1!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+
+/* Monroe typography: serif headings only; all UI and body text retain the existing font. */
+:root { --monroe-heading-font: Georgia, "Times New Roman", serif; }
+h1, h2, h3, h4, h5, h6,
+.hero.slide h1.display, .hero.slide h1.slide-heading, .rr-hero h1.display,
+.dark-head h2, .products-head h2, .customers-head h2, .mission-top h2, .ind-head h2,
+h3.pc-title, h3.fc-title, h3.rr-title, h3.rr-feature-title {
+  font-family: var(--monroe-heading-font) !important;
+}
+
+/* Lighter serif headings: Georgia regular, preserving all non-heading UI typography. */
+h1, h2, h3, h4, h5, h6,
+.hero.slide h1.display, .hero.slide h1.slide-heading, .rr-hero h1.display,
+.dark-head h2, .products-head h2, .customers-head h2, .mission-top h2, .ind-head h2,
+h3.pc-title, h3.fc-title, h3.rr-title, h3.rr-feature-title,
+#platform .acc-btn .title, .cta h2, footer h4 {
+  font-weight: 400 !important;
+}
+h1 em, h2 em, h3 em, h4 em, h5 em, h6 em,
+h1.display em, h2.display em, h3.display em,
+.hero.slide h1.display em, .hero.slide h1.slide-heading em, .rr-hero h1.display em, .cta h2 em {
+  font-weight: 400 !important;
+}
+
+/* Homepage refinements: uniform service icons, two-line About heading and lighter serif contact heading. */
+.page-home #industries .pillar .pi {
+  background: #DDF8EE !important;
+  color: #087C70 !important;
+}
+.page-home #industries .pillar .pi svg {
+  color: inherit !important;
+  stroke: currentColor !important;
+}
+.page-home #about .mission-top h2.display {
+  text-wrap: initial;
+}
+.page-home #about .mission-year .yr {
+  font-size: clamp(30px, 3.2vw, 44px) !important;
+  line-height: 1.12;
+}
+@media (max-width: 640px) {
+  .page-home #about .mission-year .yr {
+    font-size: clamp(23px, 6vw, 30px) !important;
+  }
+}
+.page-home #contact #contact-title,
+.page-home #contact #contact-title em {
+  font-family: var(--monroe-heading-font) !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+}
+
+
+/* Homepage hero image updates: local enhanced imagery and dark maroon overlay */
+.hero.slide::after,.rr-hero::after{background:linear-gradient(90deg, rgba(50,12,18,.90) 0%, rgba(77,20,30,.80) 34%, rgba(106,30,40,.50) 64%, rgba(106,30,40,.14) 100%) !important;}
+@media (max-width: 640px){.hero.slide::after,.rr-hero::after{background:linear-gradient(180deg, rgba(48,10,17,.72) 0%, rgba(64,14,24,.82) 45%, rgba(78,20,31,.92) 100%) !important;}}
+.page-home .hero-photo{filter:saturate(1.08) contrast(1.04) brightness(1.02) !important;}
+
+/* Section-specific photo focal points; preserve card dimensions and typography. */
+.page-home #cust-0 .cust-img {object-position:50% 50% !important;}
+.page-home #cust-1 .cust-img {object-position:50% 50% !important;}
+.rr-feature-media img {object-position:50% 48% !important;}
+#report .rr-thumb img {object-position:50% 58% !important;}
+#permits .rr-thumb img {object-position:50% 56% !important;}
+#meetings .rr-thumb img {object-position:50% 56% !important;}
+#elections .rr-thumb img {object-position:50% 62% !important;}
+
+/* Match the effective homepage scrim on the E-Services hero. */
+@media (min-width: 901px) {
+  .page-rent #research-top.rr-hero::after { background: linear-gradient(90deg,
+      rgba(0,0,0,.76) 0%,
+      rgba(0,0,0,.66) 24%,
+      rgba(0,0,0,.54) 42%,
+      rgba(0,0,0,.30) 56%,
+      rgba(0,0,0,.10) 70%,
+      rgba(0,0,0,0) 82%) !important; }
+}
+@media (max-width: 900px) {
+  .page-rent #research-top.rr-hero::after { background: linear-gradient(180deg,
+      rgba(0,0,0,.46) 0%,
+      rgba(0,0,0,.62) 30%,
+      rgba(0,0,0,.64) 62%,
+      rgba(0,0,0,.42) 100%) !important; }
+}
