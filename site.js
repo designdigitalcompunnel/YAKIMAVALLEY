@@ -90,7 +90,8 @@ if (updatesForm) {
     event.preventDefault();
     const email = document.getElementById('email');
     if (!email.reportValidity()) return;
-    document.getElementById('nl-msg').textContent = 'Demo registration complete. No information was sent or stored.';
+    const message = document.getElementById('nl-msg');
+    if (message) message.textContent = '';
     updatesForm.reset();
   });
 }
